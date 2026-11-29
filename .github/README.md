@@ -6,7 +6,7 @@ Availability monitoring for Archy’s dashboard and API.
 
 Upptime checks whether the dashboard and health endpoint respond. The check records show when each endpoint was last checked and whether it was reachable.
 
-<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="360" /></a>
+<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="100%" /></a>
 
 ## Status
 
